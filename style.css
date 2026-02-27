@@ -1,0 +1,38 @@
+
+ *{
+    font-family: "Cabin", sans-serif;
+ }
+
+ h1, h2, h3, h4, h5, .h1, .h2, .h3, .h4{
+    font-family: "Noto Serif", serif;
+ }
+
+ :root{
+    --yellow:rgb(241, 198, 69);
+    --orange:rgb(247, 67, 0);
+    --black:rgb(18, 18, 18);
+ }
+
+ .bg-yellow{
+    background-color: var(--yellow);
+ }
+
+ .bg-orange{
+    background-color: var(--orange);
+ }
+
+ .bg-black{
+    background-color: var(--black);
+ }
+
+ .text-yellow{
+    background-color: var(--yellow);
+ }
+
+ .text-orange{
+    background-color: var(--orange);
+ }
+
+ .text-black{
+    background-color: var(--black);
+ }
