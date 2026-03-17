@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRESTO - Chi siamo</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav id="navbar" class="navbar bg-black">
+    <div class="container-fluid nav-custom">
+      <a class="navbar-brand m-0" href="#">
+        <img id="logoNavbar" src="./media/download yellow.png" alt="logo del sito" class="logo">
+      </a>
+
+      <button class="navbar-toggler nav-toggler-center" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <img id="circleNav" src="./media/logoGiallo.png" alt="logo" class="img-fluid logo2">
+    </div>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="./annunci.html">Annunci</a></li>
+        <li class="nav-item"><a class="nav-link" href="./aboutUs.html">Chi Siamo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+  <div class="row justify-content-center align-items-center">
+
+    <div class="col-12 col-md-6 d-flex justify-content-center">
+      <div class="circle">
+        <div class="opener">+</div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 d-flex justify-content-center">
+      <div class="card-docente ">
+        <div class="card-img"></div>
+        <h3 id="cardName"></h3>
+        <p id="cardDescription"></p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="aboutUs.js"></script>
+</body>
+</html>
