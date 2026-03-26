@@ -13,8 +13,9 @@ fetch('./annunci2.json')
       let categories = data.map((annuncio) => annuncio.category);
       let uniqueCategories = Array.from(new Set(categories));
 
-      // aggiungo "All" all'inizio
-      uniqueCategories.unshift('All');
+      uniqueCategories.unshift('Tutti');
+
+      radioWrapper.innerHTML = '';
 
       uniqueCategories.forEach((category, i) => {
         let div = document.createElement('div');
@@ -74,7 +75,7 @@ fetch('./annunci2.json')
 
       let categoria = button.id;
 
-      if (categoria != 'All') {
+      if (categoria != 'Tutti') {
         let filtered = array.filter((annuncio) => annuncio.category == categoria);
         return filtered;
       } else {
