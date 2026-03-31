@@ -73,7 +73,7 @@ fetch('./annunci2.json')
         return array;
       }
 
-      let categoria = button.id;
+      let categoria = button.value;
 
       if (categoria != 'Tutti') {
         let filtered = array.filter((annuncio) => annuncio.category == categoria);
